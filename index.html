@@ -34,7 +34,7 @@ function bulle(texte,recu){
 const r=document.createElement('div');r.className=recu?'r in-msg':'r';
 const s=document.createElement('span'),d=document.createElement('div');
 s.textContent=heure();d.textContent=texte;r.append(...(recu?[d,s]:[s,d]));m.append(r);m.scrollTop=m.scrollHeight}
-function envoyer(t){bulle(t,false);setTimeout(()=>bulle('Ile-de-France Mobilites / RATP\n\nTicket d\'acces a bord SMS\n\n Ligne : BUS 318\n\n Valable le '+new Date().toLocaleDateString('fr-FR')+' '+heure(),true),1000)}
+function envoyer(t){bulle(t,false);setTimeout(()=>bulle('Ile-de-France Mobilites / RATP\n\nTicket d\'acces a bord SMS\n\n Ligne : BUS 318\n\n Valable le '+new Date().toLocaleDateString('fr-FR')+' de '+heure(),true +' à '+heure()+1),1000)}
 f.onsubmit=e=>{e.preventDefault();const t=i.value.trim();if(!t)return;envoyer(t);i.value='';b.innerHTML=wave};
 envoyer('Bus318');
 </script></body></html>
