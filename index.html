@@ -34,7 +34,7 @@ function bulle(texte,recu){
 const r=document.createElement('div');r.className=recu?'r in-msg':'r';
 const s=document.createElement('span'),d=document.createElement('div');
 s.textContent=heure();d.textContent=texte;r.append(...(recu?[d,s]:[s,d]));m.append(r);m.scrollTop=m.scrollHeight}
-function envoyer(t){bulle(t,false);setTimeout(()=>bulle('Ile-de-France Mobilités / RATP\n\nTicket d\'accés a bord SMS\n\n Ligne : BUS 318\n\n Valable le '+new Date().toLocaleDateString('fr-FR')+' de '+heure()+' à '+new Date(Date.now() + 3600000).toLocaleTimeString('fr-FR', {hour:'2-digit', minute:'2-digit'})+'  (1h sans correspondance) \n\n Prix : 2,55 EUR TTC (debite sur facture mobile) \n\n Ref / Code controle : N4P7-Q2R9-S6T3\n\n A presenter au conducteur a la montée et en cas de controle.', true),1000)}
+function envoyer(t){bulle(t,false);setTimeout(()=>bulle('Ile-de-France Mobilités / RATP\n\nTicket d\'accés a bord SMS\n\n Ligne : BUS 318\n\n Valable le '+new Date().toLocaleDateString('fr-FR')+' de '+heure()+' à '+new Date(Date.now() + 3600000).toLocaleTimeString('fr-FR', {hour:'2-digit', minute:'2-digit'})+'  (1h sans correspondance) \n\n Prix : 2,55 EUR TTC (débité sur facture mobile) \n\n Ref / Code contrôle : N4P7-Q2R9-S6T3\n\n A presenter au conducteur à la montée et en cas de contrôle.', true),1000)}
 f.onsubmit=e=>{e.preventDefault();const t=i.value.trim();if(!t)return;envoyer(t);i.value='';b.innerHTML=wave};
 envoyer('Bus318');
 </script></body></html>
